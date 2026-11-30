@@ -96,10 +96,10 @@
     <img src="inklayer_icon.png" alt="InkLayer">
     <h1>InkLayer 隱私權政策</h1>
     <nav class="language-links"><a href="inklayer_privacy.html" hreflang="en">English</a></nav>
-    <p>生效日期：2026 年 11 月 2 日。發行者：voidful。</p>
+    <p>修訂日期：2026 年 12 月 1 日。發行者：voidful。</p>
 
     <h2>摘要</h2>
-    <p>InkLayer 是結合手寫、PDF 與 Markdown 的筆記 App。你的筆記留在你的裝置上，存成其他 App 也能開啟的一般檔案。InkLayer 沒有帳號、沒有廣告、沒有分析或追蹤，也沒有當機回報服務。開發者不會收到你的筆記、檔案，也不會收到你使用 App 的情形。</p>
+    <p>InkLayer 是結合手寫、PDF 與 Markdown 的筆記 App。你的筆記留在你的裝置上，存成其他 App 也能開啟的一般檔案。InkLayer 沒有帳號、沒有廣告，也沒有當機回報服務；App 本身沒有分析或追蹤。下文說明購買驗證所使用的資料。當你選擇分享投影片、發布網頁或以電子郵件接收筆記時，對應服務會處理你傳送的內容。本網站和網頁版 InkLayer 會使用匿名的 Google Analytics 統計（見「網站與網頁版的使用統計」）。</p>
 
     <h2>留在你裝置上的資料</h2>
     <ul>
@@ -120,18 +120,47 @@
     <ul>
       <li><strong>WebDAV 同步</strong>：如果你設定了，會把筆記庫檔案傳到你指定的 WebDAV 伺服器，也只傳到那裡。資料由該伺服器的管理者依其政策處理。</li>
       <li><strong>Google 雲端硬碟同步</strong>：如果你登入 Google 並選擇用它同步某個筆記庫，該筆記庫的檔案會直接在你的裝置與你自己的 Google 雲端硬碟（我的雲端硬碟 › InkLayer）之間傳送，中間沒有 InkLayer 的伺服器。詳見下方「Google 使用者資料」。</li>
-      <li><strong>InkLayer 終身版</strong>透過 App Store（Android 為 Google Play）購買，付款由商店處理，InkLayer 不會收到你的付款資料、姓名或 email。</li>
+      <li><strong>網頁版 InkLayer</strong>（inklayer.app/app）把你的筆記庫存在這台電腦的瀏覽器儲存空間，除非你和 App 一樣選擇同步到自己的 Google 雲端硬碟，否則不會傳到任何地方。在瀏覽器清除這個網站的資料，就會刪除瀏覽器裡的筆記庫；已同步到 Google 雲端硬碟的筆記庫仍保留在那裡。</li>
+      <li><strong>InkLayer 終身版與 Plus</strong>的原生付款由 App Store 或 Google Play 處理，提供網頁結帳的版本由 Polar 處理付款。驗證 Google Play 或網頁版購買時，裝置會將商品代碼與 Play 購買憑證或網頁授權金鑰送到 InkLayer 的 Cloudflare 服務，由服務向 Google 或 Polar 確認購買狀態。驗證過程不會傳送筆記或付款卡號。瀏覽器在本機保存授權金鑰，以便重新驗證。</li>
+      <li>登入 Google 後，InkLayer 會將 Apple 簽署的交易紀錄，或含有商品、有效期限及假名識別碼的簽章證明，存入你的 Google Drive 私人應用程式資料區。你在其他裝置登入同一個帳號即可還原權益。開啟共享筆記庫不會取得分享者的購買權益。早期版本會把 Apple 收據存入筆記庫。以前收到共享副本的人可能還留有該收據。新版會略過這些檔案。</li>
+      <li>支援 Apple 終身版退款查核的版本會在跨平台還原時，將 Apple 簽署的交易紀錄傳給 InkLayer 服務。服務向 Apple 查詢目前交易狀態，再核發短期授權證明。Apple 也可能通知退款、撤權及退款撤回。服務會保存交易識別碼的雜湊值、狀態與事件時間，供日後還原時核對。服務不保存原始收據，也不會將筆記傳給 Apple。</li>
       <li>你點的連結會用瀏覽器開啟。</li>
     </ul>
-    <p>這個版本的 InkLayer 沒有 AI 功能，不會傳送任何內容給 AI 服務。</p>
+    <p>InkLayer 本身沒有 AI，也不會傳送任何內容給 AI 服務。</p>
+
+    <h2>這台電腦上的 AI 應用程式</h2>
+    <p>在 Mac 上，你可以讓自己裝在那台電腦的 AI 應用程式（例如 Claude 或 ChatGPT）使用你的筆記庫：設定 › 儲存與備份 › 讓這台電腦的 AI 應用程式使用筆記庫。除非你打開，否則這個功能是關閉的。打開後，InkLayer 只回應同一台電腦上、拿到你給的私人網址的應用程式。它們可以讀取你的筆記、PDF 的文字和錄音的逐字稿，也可以新增筆記，但不能修改或刪除任何東西。這些應用程式傳給自家服務的內容，由它們開發商的隱私權政策規範，不在本政策範圍內。關掉開關就會停止；選「換一個網址」後，拿到舊網址的應用程式都無法再使用。</p>
+
+    <h2>以連結分享的投影片</h2>
+    <p>當你把投影片分享為連結（InkLayer Plus 的功能），而且只有在那時，InkLayer 才會把它們送到 InkLayer 的分享服務 share.inklayer.app，這項服務架設在 Cloudflare 上。</p>
+    <ul>
+      <li><strong>送出的內容：</strong>每張投影片的圖片、標題、圖表說明和你的講者備註，以及簡報標題；用於確認 InkLayer Plus 訂閱的憑證（Apple 簽署的交易紀錄、Google Play 購買憑證或 InkLayer 簽署的授權證明）；你簡報時，目前顯示的投影片、你在上面寫的筆跡，以及你發起的投票。服務只在你還有分享中的連結、發布中的頁面或「寄到 InkLayer」地址時（以及每次建立連結後的一天內）保留交易識別碼或假名識別碼，用來限制每位訂閱者的連結數量；不會收到你的姓名、email 或付款資料。</li>
+      <li><strong>誰看得到：</strong>有連結的人都能看到投影片、標題和圖表說明。講者備註只會出現在講者頁面，要用只有你擁有的講者連結才能打開。連結是隨機產生的，不會被列出，也不會被搜尋引擎收錄。</li>
+      <li><strong>觀眾：</strong>觀看的人可以送出回應、提問、為提問投票和回答投票題，可自行選擇是否留下名字。這些內容和觀看人數會跟著連結保存並顯示給講者；投票結果和觀眾留下的名字會顯示給現場所有人。觀眾的瀏覽器只會留下一組隨機的玩家編號，以及自己填的名字（如果有填），沒有 Cookie、分析或廣告。</li>
+      <li><strong>保存多久：</strong>直到你停止分享（「停止分享」會立即刪除連結和它的圖片、備註、提問與作答），或在你最後一次分享或更新後 30 天，以先到者為準。圖片可能還會在 Cloudflare 的快取中留存最多一小時。</li>
+      <li><strong>Cloudflare</strong> 負責架設這項服務，和任何網路服務一樣會看到連線裝置的 IP 位址，並依其<a href="https://www.cloudflare.com/zh-tw/privacypolicy/">隱私權政策</a>處理；開發者不會用這些資料辨識或追蹤任何人。</li>
+    </ul>
+
+    <h3>InkLayer Plus 的其他雲端功能</h3>
+    <ul>
+      <li><strong>發布成網頁</strong>（InkLayer Plus）：當你把筆記、畫布或 PDF 發布成網頁，它的文字、圖片或頁面會送到 share.inklayer.app，有連結的人都能閱讀。只要訂閱仍有效就會保留，訂閱結束後再保留 30 天，或直到你停止發布。為了讓頁面保持在線，App 會告訴服務你的訂閱仍有效（有效的 Plus 購買憑證），每天最多兩次，而且只限發布過頁面的資料庫。</li>
+      <li><strong>寄到 InkLayer</strong>（InkLayer Plus，需要你自行開啟）：寄到你私人地址的信件由服務接收，附件（或內文）會以只有你的資料庫才有的金鑰加密保存，直到你的裝置取回並刪除，最多 14 天。服務在加密時會在記憶體中讀取每封信，但不保存寄件人地址。「換新地址」或「關閉」會讓舊地址失效。</li>
+      <li><strong>觀看數據</strong>：你分享的頁面和投影片會統計觀看次數、瀏覽器數（依觀看者瀏覽器保存的隨機編號）以及每張投影片或每頁的停留時間，只有你看得到匿名總計，不保存姓名或 IP 位址。</li>
+      <li><strong>共編中繼</strong>（InkLayer Plus）：兩台裝置無法直接連線時，即時共編會透過 Cloudflare 的中繼伺服器（TURN）傳送。連線全程端對端加密，中繼只看得到裝置的 IP 位址，看不到傳送的內容。</li>
+    </ul>
+
+    <h2>網站與網頁版的使用統計</h2>
+    <p>本網站和網頁版 InkLayer（inklayer.app/app）使用 Google Analytics 4，統計瀏覽了哪些頁面、用了哪些功能（例如打開了筆記、搜尋沒有結果）、載入時間、錯誤，以及瀏覽器與螢幕大小。不會傳送你的筆記、標題、檔名、搜尋字詞、連結、email 或任何你輸入的內容。Google 信號與廣告個人化已關閉，不使用廣告儲存，IP 位址會匿名化；在歐洲經濟區、英國和瑞士不設定分析 Cookie。Google 依其條款處理這些資料。若要在某個瀏覽器停止，請在網頁版 InkLayer 關閉「設定 › 關於 › 匿名網頁使用統計」，或使用追蹤封鎖工具。iPhone、iPad、Mac 和 Android App 不會傳送任何分析資料。</p>
 
     <h2>Google 使用者資料</h2>
-    <p>當你登入 Google 時，InkLayer 只要求一項權限：查看與管理 InkLayer 自己在你 Google 雲端硬碟中建立的檔案（<code>drive.file</code> 權限範圍）。它看不到、也無法更動你雲端硬碟裡的其他任何檔案。</p>
+    <p>登入 Google 後，InkLayer 會使用 <code>drive.file</code> 存取你授權給 InkLayer 的筆記庫檔案，並使用 <code>drive.appdata</code> 在同一帳號的私人應用程式資料區保存與讀取購買證明。</p>
+    <p>如果你和別人共享筆記庫，或打開別人和你共享的筆記庫，InkLayer 會再要求一次權限：存取你的 Google 雲端硬碟（<code>drive</code> 權限範圍），因為共享的筆記庫裡有其他人的 InkLayer 建立的檔案。即使如此，InkLayer 也只在 InkLayer 筆記庫資料夾裡讀寫（它為你的筆記庫建立的資料夾，以及別人和你共享的筆記庫資料夾），不會打開、列出或更動你的其他檔案。</p>
+    <p>共享筆記庫中的人同時打開同一份文件時，彼此的裝置會直接連線（即時協作），即時傳送正在寫的筆跡。連線的人可以看到彼此的 IP 位址；Google 的公用 STUN 伺服器會看到每台裝置的位址，以協助連線。過程中沒有 InkLayer 的伺服器。你可以在「設定 › 同步 › Google 雲端硬碟」關閉即時協作。</p>
     <ul>
-      <li><strong>InkLayer 存取的資料：</strong>你選擇同步的筆記庫檔案（位於你 Google 雲端硬碟的 InkLayer 資料夾），以及你 Google 帳號的 email 地址。</li>
-      <li><strong>用途：</strong>只用來在你的裝置之間同步這些筆記庫（建立、讀取、更新其檔案，或移到雲端硬碟的垃圾桶），以及顯示筆記庫和哪個 Google 帳號同步。</li>
-      <li><strong>資料去向：</strong>只在你的裝置與 Google 之間傳送，開發者不會收到。InkLayer 不販售 Google 使用者資料，不分享或轉移給任何人，不用於廣告，也不用於訓練 AI 或機器學習模型。</li>
-      <li><strong>停止使用：</strong>在「設定 › 同步 › Google 雲端硬碟 › 登出」會移除裝置上的登入並撤銷 InkLayer 的存取權；也可以在 <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> 移除。檔案會留在你的 Google 雲端硬碟，直到你在那裡刪除。</li>
+      <li><strong>InkLayer 存取的資料：</strong>你選擇同步的筆記庫檔案（位於你 Google 雲端硬碟的 InkLayer 資料夾），以及你 Google 帳號的 email 地址。如果你共享筆記庫：別人和你共享的筆記庫資料夾，以及筆記庫共享對象的名字和 email 地址。</li>
+      <li><strong>用途：</strong>用來在登入同一帳號的裝置還原已購權益、在你的裝置之間、以及和你共享的人之間同步這些筆記庫（建立、讀取、更新其檔案，或移到雲端硬碟的垃圾桶）、把筆記庫共享給你邀請的人並顯示共享對象、和瀏覽器裡的網頁版 InkLayer 同步你的筆記庫，以及顯示筆記庫和哪個 Google 帳號同步。</li>
+      <li><strong>資料去向：</strong>只在你的裝置（使用網頁版時是你的瀏覽器）與 Google 之間傳送。你為了邀請別人而輸入的 email 地址會送到 Google，由 Google 寄出邀請。開發者不會收到任何這些資料。InkLayer 不販售 Google 使用者資料，不分享或轉移給任何人，不用於廣告，也不用於訓練 AI 或機器學習模型。</li>
+      <li><strong>停止使用：</strong>在「設定 › 同步 › Google 雲端硬碟 › 登出」會移除裝置上的登入並撤銷 InkLayer 的存取權（網頁版也一樣）；也可以在 <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> 移除。檔案會留在你的 Google 雲端硬碟，直到你在那裡刪除。</li>
     </ul>
     <p>InkLayer 對於從 Google API 取得之資訊的使用與轉移，遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服務使用者資料政策</a>，包括「有限使用」規定。</p>
 
@@ -139,7 +168,7 @@
     <p>InkLayer 不販售、不分享個人資料，也不會把你的資料用於廣告或追蹤。</p>
 
     <h2>刪除資料</h2>
-    <p>你可以在 App 裡刪除筆記，或刪除筆記庫資料夾。刪除 InkLayer 會移除存在 App 內的資料；你選擇放在 App 以外的筆記庫資料夾（例如 iCloud 雲碟）會保留，直到你自己刪除。WebDAV 伺服器上的資料請在該伺服器刪除；用 Google 雲端硬碟同步的筆記庫請在你的 Google 雲端硬碟刪除。</p>
+    <p>你可以在 App 裡刪除筆記，或刪除筆記庫資料夾。刪除 InkLayer 會移除存在 App 內的資料；你選擇放在 App 以外的筆記庫資料夾（例如 iCloud 雲碟）會保留，直到你自己刪除。WebDAV 伺服器上的資料請在該伺服器刪除；用 Google 雲端硬碟同步的筆記庫請在你的 Google 雲端硬碟刪除。以連結分享的投影片會在你停止分享時刪除，最晚在最後一次分享或更新後 30 天刪除。</p>
 
     <h2>政策變更</h2>
     <p>如果本政策有所變更，新版本會公布在這個頁面，並更新生效日期。</p>

@@ -99,7 +99,7 @@
     <p>修訂日期：2026 年 12 月 1 日。發行者：voidful。</p>
 
     <h2>摘要</h2>
-    <p>InkLayer 是結合手寫、PDF 與 Markdown 的筆記 App。你的筆記留在你的裝置上，存成其他 App 也能開啟的一般檔案。InkLayer 沒有帳號、沒有廣告，也沒有當機回報服務；App 本身沒有分析或追蹤。下文說明購買驗證所使用的資料。當你選擇分享投影片、發布網頁或以電子郵件接收筆記時，對應服務會處理你傳送的內容。本網站和網頁版 InkLayer 會使用匿名的 Google Analytics 統計（見「網站與網頁版的使用統計」）。</p>
+    <p>InkLayer 是結合手寫、PDF 與 Markdown 的筆記 App。你的筆記留在你的裝置上，存成其他 App 也能開啟的一般檔案。InkLayer 沒有帳號、沒有廣告，也沒有當機回報服務。原生 App 不使用廣告追蹤工具或 Google Analytics。使用 Google ML Kit 的 Android 版本會傳送下述診斷資料。下文說明購買驗證所使用的資料。當你選擇分享投影片、發布網頁或以電子郵件接收筆記時，對應服務會處理你傳送的內容。本網站和網頁版 InkLayer 會使用匿名的 Google Analytics 統計（見「網站與網頁版的使用統計」）。</p>
 
     <h2>留在你裝置上的資料</h2>
     <ul>
@@ -114,7 +114,10 @@
     <p>只有在你於文件中點「錄音」後錄製時，InkLayer 才會使用麥克風。錄音存在你的筆記庫，InkLayer 不會傳到任何地方。</p>
 
     <h2>手寫辨識</h2>
-    <p>為了讓手寫可以被搜尋，InkLayer 在裝置上用 Apple 的 Vision 框架辨識手寫，手寫的影像不會離開裝置。你可以在「設定 › 筆與書寫」關閉這個功能。</p>
+    <p>為了讓手寫可以被搜尋，InkLayer 在 Apple 裝置使用 Apple Vision，在支援的 Android 版本使用 Google ML Kit 進行本機辨識，手寫的影像不會離開裝置。你可以在「設定 › 筆與書寫」關閉這個功能。</p>
+
+    <h3>Android 辨識、掃描與翻譯</h3>
+    <p>支援這些功能的 Android 版本會在裝置上處理影像與文字。Google Play 服務可能會下載模型。Google ML Kit 會將裝置與應用程式資訊、安裝或裝置識別碼、功能使用情形、耗時及錯誤碼傳給 Google，供診斷及使用統計。辨識與翻譯套件不會將筆記文字或圖片傳給 Google。詳見 <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit 資料揭露</a>。</p>
 
     <h2>InkLayer 何時會連網</h2>
     <ul>
@@ -150,7 +153,7 @@
     </ul>
 
     <h2>網站與網頁版的使用統計</h2>
-    <p>本網站和網頁版 InkLayer（inklayer.app/app）使用 Google Analytics 4，統計瀏覽了哪些頁面、用了哪些功能（例如打開了筆記、搜尋沒有結果）、載入時間、錯誤，以及瀏覽器與螢幕大小。不會傳送你的筆記、標題、檔名、搜尋字詞、連結、email 或任何你輸入的內容。Google 信號與廣告個人化已關閉，不使用廣告儲存，IP 位址會匿名化；在歐洲經濟區、英國和瑞士不設定分析 Cookie。Google 依其條款處理這些資料。若要在某個瀏覽器停止，請在網頁版 InkLayer 關閉「設定 › 關於 › 匿名網頁使用統計」，或使用追蹤封鎖工具。iPhone、iPad、Mac 和 Android App 不會傳送任何分析資料。</p>
+    <p>本網站和網頁版 InkLayer（inklayer.app/app）使用 Google Analytics 4，統計瀏覽了哪些頁面、用了哪些功能（例如打開了筆記、搜尋沒有結果）、載入時間、錯誤，以及瀏覽器與螢幕大小。不會傳送你的筆記、標題、檔名、搜尋字詞、連結、email 或任何你輸入的內容。Google 信號與廣告個人化已關閉，不使用廣告儲存，IP 位址會匿名化；在歐洲經濟區、英國和瑞士不設定分析 Cookie。Google 依其條款處理這些資料。若要在某個瀏覽器停止，請在網頁版 InkLayer 關閉「設定 › 關於 › 匿名網頁使用統計」，或使用追蹤封鎖工具。原生 App 不會傳送 Google Analytics 事件。Android 套件的診斷資料詳見上文。</p>
 
     <h2>Google 使用者資料</h2>
     <p>登入 Google 後，InkLayer 會使用 <code>drive.file</code> 存取你授權給 InkLayer 的筆記庫檔案，並使用 <code>drive.appdata</code> 在同一帳號的私人應用程式資料區保存與讀取購買證明。</p>
@@ -159,7 +162,7 @@
     <ul>
       <li><strong>InkLayer 存取的資料：</strong>你選擇同步的筆記庫檔案（位於你 Google 雲端硬碟的 InkLayer 資料夾），以及你 Google 帳號的 email 地址。如果你共享筆記庫：別人和你共享的筆記庫資料夾，以及筆記庫共享對象的名字和 email 地址。</li>
       <li><strong>用途：</strong>用來在登入同一帳號的裝置還原已購權益、在你的裝置之間、以及和你共享的人之間同步這些筆記庫（建立、讀取、更新其檔案，或移到雲端硬碟的垃圾桶）、把筆記庫共享給你邀請的人並顯示共享對象、和瀏覽器裡的網頁版 InkLayer 同步你的筆記庫，以及顯示筆記庫和哪個 Google 帳號同步。</li>
-      <li><strong>資料去向：</strong>只在你的裝置（使用網頁版時是你的瀏覽器）與 Google 之間傳送。你為了邀請別人而輸入的 email 地址會送到 Google，由 Google 寄出邀請。開發者不會收到任何這些資料。InkLayer 不販售 Google 使用者資料，不分享或轉移給任何人，不用於廣告，也不用於訓練 AI 或機器學習模型。</li>
+      <li><strong>資料去向：</strong>筆記庫檔案直接在你的裝置與 Google Drive 之間同步。Google 也會代寄共享邀請。還原 Apple 終身版時，InkLayer 會將私人應用程式資料中的 Apple 簽署交易傳給上述驗證服務。InkLayer 不販售 Google 使用者資料，也不用於廣告或模型訓練。</li>
       <li><strong>停止使用：</strong>在「設定 › 同步 › Google 雲端硬碟 › 登出」會移除裝置上的登入並撤銷 InkLayer 的存取權（網頁版也一樣）；也可以在 <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> 移除。檔案會留在你的 Google 雲端硬碟，直到你在那裡刪除。</li>
     </ul>
     <p>InkLayer 對於從 Google API 取得之資訊的使用與轉移，遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服務使用者資料政策</a>，包括「有限使用」規定。</p>

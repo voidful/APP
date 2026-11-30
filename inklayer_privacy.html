@@ -99,7 +99,7 @@
     <p>Revised 1 December 2026. Publisher: voidful.</p>
 
     <h2>Summary</h2>
-    <p>InkLayer is a note-taking app for handwriting, PDFs and Markdown. Your notes stay on your device, in ordinary files you can also open with other apps. InkLayer has no account, no advertising and no crash-reporting service, and the apps have no analytics or tracking. Purchase verification uses the information described below. When you choose to share slides, publish pages or receive notes by email, the corresponding service processes the content you send. This website and InkLayer on the web use anonymous Google Analytics statistics (see "Website and web analytics").</p>
+    <p>InkLayer is a note-taking app for handwriting, PDFs and Markdown. Your notes stay on your device, in ordinary files you can also open with other apps. InkLayer has no account, no advertising and no crash-reporting service, and the native apps do not use advertising trackers or Google Analytics. Android builds that include Google ML Kit use its diagnostics as described below. Purchase verification uses the information described below. When you choose to share slides, publish pages or receive notes by email, the corresponding service processes the content you send. This website and InkLayer on the web use anonymous Google Analytics statistics (see "Website and web analytics").</p>
 
     <h2>What stays on your device</h2>
     <ul>
@@ -114,7 +114,10 @@
     <p>InkLayer uses the microphone only while you record in a document after tapping Record. Recordings are saved in your library. InkLayer does not send them anywhere.</p>
 
     <h2>Handwriting recognition</h2>
-    <p>To make handwriting searchable, InkLayer recognizes it on the device with Apple's Vision framework. Images of your handwriting never leave the device. You can turn this off in Settings › Pencil &amp; writing.</p>
+    <p>To make handwriting searchable, InkLayer recognizes it on the device with Apple Vision on Apple devices or Google ML Kit in supported Android builds. Images of your handwriting never leave the device. You can turn this off in Settings › Pencil &amp; writing.</p>
+
+    <h3>Android recognition, scanning and translation</h3>
+    <p>Supported Android builds process images and text on the device. Google Play services may download models. Google ML Kit sends device and app information, installation or device identifiers, feature usage, timings and error codes to Google for diagnostics and usage analysis. The recognition and translation SDKs do not send your note text or images to Google. <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google’s ML Kit data disclosure</a>.</p>
 
     <h2>When InkLayer uses the network</h2>
     <ul>
@@ -150,7 +153,7 @@
     </ul>
 
     <h2>Website and web analytics</h2>
-    <p>This website and InkLayer on the web (inklayer.app/app) use Google Analytics 4 to count pages viewed, which features are used (for example that a note was opened or a search found nothing), timings, errors, and the browser and screen size. They never send your notes, titles, file names, search words, links, email address or anything you type. Google Signals and ad personalization are off, no advertising storage is used and IP addresses are anonymized; in the EEA, the UK and Switzerland no analytics cookies are set. Google processes this data under its own terms. To stop it in a browser, turn off Settings › About › Anonymous web analytics in InkLayer on the web, or use a tracking blocker. The iPhone, iPad, Mac and Android apps send no analytics.</p>
+    <p>This website and InkLayer on the web (inklayer.app/app) use Google Analytics 4 to count pages viewed, which features are used (for example that a note was opened or a search found nothing), timings, errors, and the browser and screen size. They never send your notes, titles, file names, search words, links, email address or anything you type. Google Signals and ad personalization are off, no advertising storage is used and IP addresses are anonymized; in the EEA, the UK and Switzerland no analytics cookies are set. Google processes this data under its own terms. To stop it in a browser, turn off Settings › About › Anonymous web analytics in InkLayer on the web, or use a tracking blocker. The native apps do not send Google Analytics events. Android SDK diagnostics are described above.</p>
 
     <h2>Google user data</h2>
     <p>When you sign in to Google, InkLayer uses <code>drive.file</code> to access the library files you authorize for InkLayer and <code>drive.appdata</code> to store and read purchase proofs in your account’s private app data.</p>
@@ -159,7 +162,7 @@
     <ul>
       <li><strong>What InkLayer accesses:</strong> the files of the libraries you choose to sync, in the InkLayer folder of your Google Drive, and your Google account's email address. If you share libraries: the library folders shared with you, and the names and email addresses of the people a library is shared with.</li>
       <li><strong>How it is used:</strong> to restore purchases on devices signed in to your account, to sync those libraries between your devices and the people you share them with (creating, reading, updating and moving to the Drive trash their files), to share a library with the people you invite and show who it is shared with, to sync your libraries with InkLayer on the web in your browser, and to show which Google account a library syncs with.</li>
-      <li><strong>Where it goes:</strong> only between your device (or your browser, for InkLayer on the web) and Google. An email address you type to invite someone goes to Google, which sends them the invitation. The developer never receives any of it. InkLayer does not sell Google user data, does not share or transfer it to anyone, does not use it for advertising, and does not use it to train AI or machine-learning models.</li>
+      <li><strong>Where it goes:</strong> library files sync directly between your device and Google Drive. Google also delivers library invitations. When you restore an Apple Lifetime purchase, InkLayer sends its signed transaction from private app data to the verification service described above. InkLayer does not sell Google user data or use it for advertising or model training.</li>
       <li><strong>Stopping:</strong> Settings › Sync › Google Drive › Sign Out removes the sign-in from the device and withdraws InkLayer's access (in the browser too); you can also remove it at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. The files stay in your Google Drive until you delete them there.</li>
     </ul>
     <p>InkLayer's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>

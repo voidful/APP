@@ -96,10 +96,10 @@
     <img src="inklayer_icon.png" alt="InkLayer">
     <h1>InkLayer Privacy Policy</h1>
     <nav class="language-links"><a href="inklayer_privacy_zh-TW.html" hreflang="zh-Hant">繁體中文</a></nav>
-    <p>Effective 2 November 2026. Publisher: voidful.</p>
+    <p>Revised 1 December 2026. Publisher: voidful.</p>
 
     <h2>Summary</h2>
-    <p>InkLayer is a note-taking app for handwriting, PDFs and Markdown. Your notes stay on your device, in ordinary files you can also open with other apps. InkLayer has no account, no advertising, no analytics or tracking, and no crash-reporting service. The developer does not receive your notes, your files, or information about how you use the app.</p>
+    <p>InkLayer is a note-taking app for handwriting, PDFs and Markdown. Your notes stay on your device, in ordinary files you can also open with other apps. InkLayer has no account, no advertising and no crash-reporting service, and the apps have no analytics or tracking. Purchase verification uses the information described below. When you choose to share slides, publish pages or receive notes by email, the corresponding service processes the content you send. This website and InkLayer on the web use anonymous Google Analytics statistics (see "Website and web analytics").</p>
 
     <h2>What stays on your device</h2>
     <ul>
@@ -120,18 +120,47 @@
     <ul>
       <li><strong>WebDAV sync</strong>, if you set it up, sends your library files to the WebDAV server you chose, and only there. Whoever runs that server handles the data under their own policy.</li>
       <li><strong>Google Drive sync</strong>, if you sign in with Google and choose to sync a library there, moves that library's files directly between your devices and your own Google Drive (My Drive › InkLayer). There is no InkLayer server in between. See "Google user data" below.</li>
-      <li><strong>InkLayer Lifetime</strong> is bought through the App Store (or Google Play on Android). The store processes the payment; InkLayer never receives your payment details, name or email.</li>
+      <li><strong>InkLayer on the web</strong> (inklayer.app/app) keeps your libraries in that browser's storage on your computer, and sends them nowhere unless you sync them with your own Google Drive, as in the app. Clearing the site's data in your browser deletes them from it; libraries synced with Google Drive stay there.</li>
+      <li><strong>InkLayer Lifetime and Plus.</strong> The App Store or Google Play handles native payments. Where web checkout is available, Polar handles web payments. To verify a Play or web purchase, your device sends the product ID and Play purchase token or web license key to InkLayer’s service on Cloudflare. The service checks the purchase with Google or Polar. Verification sends no notes or payment card details. The browser stores the license key on your device for later checks.</li>
+      <li>When you sign in to Google, InkLayer saves Apple’s signed transaction or a signed proof containing the product, expiry and a pseudonymous identifier in your private Google Drive app data. Signing in to the same account on another device restores eligible purchases. Opening a shared library grants no purchase rights. Earlier versions saved Apple receipts inside library folders. Someone who received a copy of such a folder may still have its receipt. Updated versions ignore these files.</li>
+      <li>In versions with Apple Lifetime refund checks, restoring this purchase across platforms sends the Apple-signed transaction to the InkLayer service. The service asks Apple for the current transaction status and issues a short-lived proof. Apple may also send signed refund, revocation or reversal notices. The service keeps a hashed transaction identifier, the status and the event time so that future restores honor the latest decision. It does not store the original receipt on the server or send your notes to Apple.</li>
       <li>Links you tap open in your browser.</li>
     </ul>
-    <p>This version of InkLayer has no AI features and sends nothing to any AI service.</p>
+    <p>InkLayer has no AI of its own and sends nothing to any AI service.</p>
+
+    <h2>AI apps on your computer</h2>
+    <p>On a Mac you can let AI apps you have installed there, such as Claude or ChatGPT, use your library: Settings › Storage &amp; backup › Let AI apps on this computer use the library. It is off unless you turn it on. InkLayer then answers only apps on the same computer that you gave its private address. They can read your notes, the text of your PDFs and your recordings' transcripts, and add notes; they can't change or delete anything. What those apps send to their own services is covered by their makers' privacy policies, not this one. Turning the switch off stops it, and New address shuts out every app given the old address.</p>
+
+    <h2>Slides shared as a link</h2>
+    <p>If you share slides as a link (part of InkLayer Plus), and only then, InkLayer sends them to its sharing service at share.inklayer.app, which runs on Cloudflare.</p>
+    <ul>
+      <li><strong>What is sent:</strong> a picture of each slide, its title, the descriptions of its figures and your speaker notes, and the talk's title; a credential the service uses to verify your Plus subscription (an Apple signed transaction, a Google Play purchase token or an InkLayer-signed proof); and while you present, the slide shown, the ink you write on it and the polls you start. The service keeps the transaction or pseudonymous identifier only while you have shared links, published pages or an Email to InkLayer address (and for a day after you make a link), to limit how many links one subscriber has. It never receives your name, email or payment details.</li>
+      <li><strong>Who sees it:</strong> anyone with the link sees the slides, their titles and descriptions. Your speaker notes appear only in the presenter's view, which opens with the presenter link that only you have. Links are random, and they are not listed or indexed by search engines.</li>
+      <li><strong>The audience:</strong> people watching can react, ask questions, vote for questions and answer polls, with a name if they choose to give one. These, and how many people are watching, are kept with the link and shown to the presenter; poll results and names given are shown to everyone in the room. A viewer's browser keeps only a random player number and the name they typed, if any. There are no cookies, analytics or advertising.</li>
+      <li><strong>How long:</strong> until you stop sharing (Stop Sharing deletes the link with its pictures, notes, questions and answers at once), or 30 days after you last shared or updated it, whichever comes first. A picture may stay in Cloudflare's cache for up to an hour afterwards.</li>
+      <li><strong>Cloudflare</strong> hosts the service and, like any network, sees the IP addresses of the devices that connect; it handles them under its own <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>. The developer does not use them to identify or track anyone.</li>
+    </ul>
+
+    <h3>More with InkLayer Plus</h3>
+    <ul>
+      <li><strong>Published pages</strong> (InkLayer Plus): when you publish a note, canvas or PDF as a web page, its text, pictures or pages go to share.inklayer.app and anyone with the link can read them. They stay while your subscription runs and 30 days after, or until you stop publishing. To keep them up, the app tells the service your subscription runs (a valid Plus purchase credential), at most twice a day, only for a library that published a page.</li>
+      <li><strong>Email to InkLayer</strong> (InkLayer Plus, off unless you turn it on): mail sent to your private address is received by the service, which keeps its attachments (or its text) encrypted with a key only your library holds, until your device picks them up and deletes them, 14 days at most. The service reads each message in memory while it encrypts it, and doesn't keep the sender's address. New Address or Turn Off stops the old address.</li>
+      <li><strong>Views</strong>: pages and slides you share count visits, browsers (by a random number the viewer's browser keeps) and time per slide or page, as anonymous totals only you see. No names or IP addresses are kept.</li>
+      <li><strong>Live editing relay</strong> (InkLayer Plus): when two devices can't connect directly, their live editing goes through Cloudflare's relay (TURN). The connection stays encrypted end to end; the relay sees the devices' IP addresses but not what they send.</li>
+    </ul>
+
+    <h2>Website and web analytics</h2>
+    <p>This website and InkLayer on the web (inklayer.app/app) use Google Analytics 4 to count pages viewed, which features are used (for example that a note was opened or a search found nothing), timings, errors, and the browser and screen size. They never send your notes, titles, file names, search words, links, email address or anything you type. Google Signals and ad personalization are off, no advertising storage is used and IP addresses are anonymized; in the EEA, the UK and Switzerland no analytics cookies are set. Google processes this data under its own terms. To stop it in a browser, turn off Settings › About › Anonymous web analytics in InkLayer on the web, or use a tracking blocker. The iPhone, iPad, Mac and Android apps send no analytics.</p>
 
     <h2>Google user data</h2>
-    <p>When you sign in with Google, InkLayer asks for one permission: to see and manage the files InkLayer itself creates in your Google Drive (the <code>drive.file</code> scope). It cannot see or change any other file in your Drive.</p>
+    <p>When you sign in to Google, InkLayer uses <code>drive.file</code> to access the library files you authorize for InkLayer and <code>drive.appdata</code> to store and read purchase proofs in your account’s private app data.</p>
+    <p>If you share a library with other people, or open libraries shared with you, InkLayer asks once more, for access to your Google Drive (the <code>drive</code> scope), because a shared library holds files that other people's InkLayer created. Even then InkLayer reads and writes only inside InkLayer library folders (the folders it made for your libraries, and library folders shared with you). It does not open, list or change your other files.</p>
+    <p>When people in a shared library have the same document open, their devices connect directly (live editing) and send each other the ink as it is written. The people connected can see each other's IP addresses, and Google's public STUN servers see each device's address to help it connect. No InkLayer server is involved. You can turn live editing off in Settings › Sync › Google Drive.</p>
     <ul>
-      <li><strong>What InkLayer accesses:</strong> the files of the libraries you choose to sync, in the InkLayer folder of your Google Drive, and your Google account's email address.</li>
-      <li><strong>How it is used:</strong> only to sync those libraries between your devices (creating, reading, updating and moving to the Drive trash their files) and to show which Google account a library syncs with.</li>
-      <li><strong>Where it goes:</strong> only between your device and Google. The developer never receives it. InkLayer does not sell Google user data, does not share or transfer it to anyone, does not use it for advertising, and does not use it to train AI or machine-learning models.</li>
-      <li><strong>Stopping:</strong> Settings › Sync › Google Drive › Sign Out removes the sign-in from the device and withdraws InkLayer's access; you can also remove it at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. The files stay in your Google Drive until you delete them there.</li>
+      <li><strong>What InkLayer accesses:</strong> the files of the libraries you choose to sync, in the InkLayer folder of your Google Drive, and your Google account's email address. If you share libraries: the library folders shared with you, and the names and email addresses of the people a library is shared with.</li>
+      <li><strong>How it is used:</strong> to restore purchases on devices signed in to your account, to sync those libraries between your devices and the people you share them with (creating, reading, updating and moving to the Drive trash their files), to share a library with the people you invite and show who it is shared with, to sync your libraries with InkLayer on the web in your browser, and to show which Google account a library syncs with.</li>
+      <li><strong>Where it goes:</strong> only between your device (or your browser, for InkLayer on the web) and Google. An email address you type to invite someone goes to Google, which sends them the invitation. The developer never receives any of it. InkLayer does not sell Google user data, does not share or transfer it to anyone, does not use it for advertising, and does not use it to train AI or machine-learning models.</li>
+      <li><strong>Stopping:</strong> Settings › Sync › Google Drive › Sign Out removes the sign-in from the device and withdraws InkLayer's access (in the browser too); you can also remove it at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. The files stay in your Google Drive until you delete them there.</li>
     </ul>
     <p>InkLayer's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
@@ -139,7 +168,7 @@
     <p>InkLayer does not sell or share personal data and does not use your data for advertising or tracking.</p>
 
     <h2>Deleting your data</h2>
-    <p>Delete notes in the app, or delete the library folder. Deleting InkLayer removes the data stored inside the app; a library folder you chose outside the app, for example in iCloud Drive, stays until you delete it. Data on your WebDAV server is deleted on that server, and libraries synced with Google Drive are deleted in your Google Drive.</p>
+    <p>Delete notes in the app, or delete the library folder. Deleting InkLayer removes the data stored inside the app; a library folder you chose outside the app, for example in iCloud Drive, stays until you delete it. Data on your WebDAV server is deleted on that server, and libraries synced with Google Drive are deleted in your Google Drive. Slides shared as a link are deleted when you stop sharing them, or 30 days after you last shared or updated them.</p>
 
     <h2>Changes</h2>
     <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>

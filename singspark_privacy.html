@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-Hant">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -51,27 +51,45 @@
   <main>
     <section class="card">
       <h1>SingSpark Privacy Policy</h1>
-      <p class="meta">Effective date: November 28, 2026</p>
+      <p class="meta">Effective date: December 1, 2026</p>
 
-      <p>SingSpark is a private singing-practice app for iPhone and iPad. It is designed to work without accounts, advertising, social ranking, or cloud upload. This policy explains what information SingSpark uses, what stays on your device, and what choices you have.</p>
+      <p>SingSpark is a private singing-practice app for iPhone and iPad. You can practice without an account. Ordinary practice recordings stay on your device. You can choose to export a recording or publish a four-note pattern in Melody Relay. This policy explains what information SingSpark uses, what stays on your device, and what choices you have.</p>
 
       <h2>Summary</h2>
       <ul>
         <li>SingSpark does not create user accounts.</li>
-        <li>SingSpark does not include ads, third-party analytics SDKs, or tracking SDKs.</li>
+        <li>You can choose to share app usage analytics, join the daily singing circle, or invite a friend to sing. These features exclude your voice, pitch samples, camera images, lyrics, song titles, scores and notes.</li>
         <li>SingSpark does not sell or share personal data for advertising or tracking.</li>
         <li>Recordings, imported audio files, pitch data, singing analysis, Auto Tune processing, and latency calibration data are processed on your device.</li>
-        <li>Your recordings are not uploaded to our servers.</li>
+        <li>If you choose to publish a four-note melody, other users can play the notes on their own device.</li>
       </ul>
 
-      <h2>Data We Do Not Collect</h2>
-      <p>In the current version, SingSpark does not collect, transmit, sell, or share personal data for tracking, advertising, analytics, profiling, or social features. We do not operate a user account system and we do not run a backend service that receives your singing recordings or practice history.</p>
+      <h2>Optional app usage analytics</h2>
+      <p>Usage analytics is off by default. When the service is available, you can turn it on in Help &amp; Privacy. If you previously shared Academy-only analytics, the new setting starts off. You can practice, join the daily singing circle or invite a friend with analytics off.</p>
+      <p>If you opt in, SingSpark reports which features you use and whether certain actions start, finish or fail. Examples include opening Sing or Works, using a singing tool, reporting a completed invitation, selecting a lesson, retrying an exercise, opening a plan, or trying to buy or restore a purchase. A purchase event can identify the product. Analytics excludes payment details, transaction IDs, invitation codes and the content you create.</p>
+      <p>Events include a random installation ID, an event ID, a session ID and the time. Events can also report how long the app was active in the foreground between actions. The installation ID lets us see which features people return to across sessions. Our service stores these events in Cloudflare D1. If Google Analytics 4 is configured, our server also forwards the installation ID and selected event data to Google through its Measurement Protocol. We use the reports to improve SingSpark. We do not use advertising identifiers or build advertising audiences.</p>
+      <p>The app holds up to 120 unsent events for up to 48 hours. Turning analytics off stops future submissions and clears unsent events and the local identifier. Turning it back on creates a new identifier. Previously received D1 events are scheduled for removal after 90 days. Google applies the GA4 property's retention settings to user and event details. Aggregated reports may remain available longer.</p>
+
+      <h2>Daily singing circle</h2>
+      <p>When this service is available, you can practice on your own and see how many completions and encouragements the group has reported today. Opening the circle retrieves these two totals and the UTC date. You decide whether to report a locally saved take. Once another credential has also reported completion, you can send the group one preset encouragement. The circle does not stream audio or show participant lists, profiles or individual messages.</p>
+      <p>For each report, the app sends the UTC day and a credential used only for that day. Cloudflare stores the day, a digest of the credential, whether it sent encouragement and the group totals. It stores no recording, song title, lyrics, score, sheet music, free text or precise time in these records. The count measures distinct daily credentials. A person using multiple devices may count more than once. The public totals reset at midnight UTC. Scheduled cleanup deletes expired days and their credentials. Provider backups may persist longer.</p>
+
+      <h2>Optional singing invitations</h2>
+      <p>You can share a link that opens a singing mode. When online invitations are available, you can also create a seven-day invitation. Cloudflare stores the mode, a random invitation code, an expiry time and the completion count. Anyone with the link can view the mode and count and may forward it. Each person chooses their own song. The invitation does not send recordings, song titles, scores or contact lists.</p>
+      <p>After you record and save a take on your device, you choose whether to report completion. The app then sends a token specific to that invitation. The service stores a digest of the token so repeat submissions count once. The total counts reports and may include multiple devices belonging to one person. Usage analytics, if enabled separately, may record use of the invitation feature without its code or token.</p>
+      <p>Removing an invitation from your device leaves the shared count in place. The online link expires after seven days. Scheduled cleanup removes expired invitations and their token digests. Provider backups may persist longer. Cloudflare processes network data such as IP addresses to deliver requests and limit abuse. The invitation database does not store those addresses. A basic singing link has no online completion count.</p>
+
+      <h2>Optional sharing in Melody Relay</h2>
+      <p>You can choose four pitches from five preset notes, play the phrase on your device and sing along. Selecting “Share these four notes” publishes that pattern so others can play it with their device’s built-in sound and answer with another pattern. Your recording, voice, lyrics and free text are never part of the relay.</p>
+      <p>Cloudflare D1 stores the four-note pattern, its preset prompt, entry identifier, parent entry identifier for a reply, creation time, visibility and a relay-specific author key derived from the submitting installation’s credential. The feed publishes the pattern, prompt, entry and parent identifiers and author key. People can hide an author on their device. Usage analytics is optional. GA4 does not receive the notes, entry identifiers or relay credentials.</p>
+      <p>Entries are public for up to seven days. You can withdraw one from the original installation. Reporting sends the entry identifier and a relay credential. D1 stores a reporter key derived from that credential. Three distinct reporting credentials automatically hide an entry. Withdrawal or hiding stops new public reads immediately. An hourly cleanup deletes expired entries and their reports in batches. Previously downloaded patterns and provider backups can persist longer.</p>
+      <p>For removal requests, rights concerns, or help after losing access to your original installation, contact <a href="mailto:support@eric-lam.com">support@eric-lam.com</a> with the prompt, approximate date or entry identifier if available.</p>
 
       <h2>Microphone</h2>
       <p>SingSpark asks for microphone access only when needed for singing practice features, such as live vocal monitoring, pitch detection, recording, latency calibration, and singing analysis. Microphone input is processed locally on your device. When you stop practice or recording, SingSpark stops the active recording session according to the app controls and iOS lifecycle behavior.</p>
 
       <h2>Recordings and Practice Data</h2>
-      <p>Your recordings are stored locally in SingSpark's app storage on your device. SingSpark may also store local metadata such as recording names, dates, duration, selected vocal effect, waveform data, pitch samples, spectrum bands, coach-analysis results, Auto Tune settings, volume settings, and Bluetooth latency calibration values. These items are used to show your library, replay recordings, provide singing feedback, and remember your preferred practice setup.</p>
+      <p>Ordinary practice recordings are stored locally in SingSpark's app storage on your device. SingSpark may also store local metadata such as recording names, dates, duration, selected vocal effect, waveform data, pitch samples, spectrum bands, coach-analysis results, Auto Tune settings, volume settings, and Bluetooth latency calibration values. These items are used to show your library, replay recordings, provide singing feedback, and remember your preferred practice setup.</p>
       <p>Deleting a recording in SingSpark removes it from the app's local library. You can also remove local app data by deleting SingSpark from your device. If you choose to export or share a recording using iOS sharing features, the shared copy is handled by the destination you choose.</p>
 
       <h2>Imported Audio and Other Music Apps</h2>
@@ -85,7 +103,7 @@
       <p>In a Vocal Academy lesson you can choose to hold your iPhone against your ribs so the app can sense your breathing movement, and the app can tap out a breathing rhythm with haptics. The motion readings are used on your device while the lesson is open; they are not stored or uploaded.</p>
 
       <h2>Lyrics, SharePlay and Song Suggestions</h2>
-      <p>On iOS 26 or later, SingSpark can recognize a song's lyrics on your device with Apple's speech recognition; Apple may download its speech model once, and your audio is not sent to us. In a FaceTime call with SharePlay, the song you choose to share (its backing track, pitch line and lyrics) is sent to the people in the call through Apple's SharePlay and removed when the session ends. To suggest pop songs for your voice, SingSpark downloads public chart lists and song previews from Apple and measures them on your device; your voice range stays on your device.</p>
+      <p>On iOS 26 or later, SingSpark can recognize a song's lyrics on your device with Apple's speech recognition; Apple may download its speech model once, and your audio is not sent to us. In a FaceTime SharePlay session, each person chooses and confirms a local copy of the same backing track that they have permission to use. SingSpark exchanges readiness and playback controls through Apple’s SharePlay. Audio files, song titles, pitch guides and lyrics stay on each participant’s device. To suggest pop songs for your voice, SingSpark downloads public chart lists and song previews from Apple and measures them on your device; your voice range stays on your device.</p>
 
       <h2>In-App Purchase</h2>
       <p>SingSpark Pro and Pro Academy (including the Academy add-on) are offered through Apple's In-App Purchase system. Apple processes the payment and provides SingSpark with StoreKit transaction and entitlement information so the app can unlock Pro and Academy features. We do not receive your full payment card number or banking details.</p>
@@ -97,47 +115,67 @@
       <p>If you contact us by email, we will receive the email address and information you choose to include in your message, such as device model, iOS version, screenshots, or a description of the issue. We use support messages only to respond to your request and improve SingSpark support. Please do not send private recordings unless we specifically ask and you are comfortable sharing them.</p>
 
       <h2>Children's Privacy</h2>
-      <p>SingSpark is not designed to knowingly collect personal data from children. Because recordings and practice data stay local by default, a parent or guardian can remove them by deleting recordings in the app or deleting the app from the device.</p>
+      <p>SingSpark is not designed to knowingly collect personal data from children. Ordinary practice recordings stay on the device by default. A parent or guardian can contact support for help with removing a shared melody.</p>
 
       <h2>Your Choices</h2>
       <ul>
         <li>You can grant or revoke microphone, camera and photo-library permission in iOS Settings.</li>
-        <li>You can delete recordings inside SingSpark.</li>
+        <li>You can change app usage analytics in Help &amp; Privacy. You decide separately whether to report to the daily circle, send encouragement or share a friend invitation.</li>
+        <li>You can delete ordinary practice recordings inside SingSpark and withdraw a public melody from its original installation.</li>
         <li>You can decide whether to export or share recordings.</li>
         <li>You can restore your purchases using Apple's purchase restoration flow.</li>
         <li>You can contact us to ask questions about this policy or support messages you sent us.</li>
       </ul>
 
       <h2>Changes</h2>
-      <p>We may update this policy if SingSpark's features or data practices change, for example if a future version adds cloud sync, server-side analysis, crash reporting, or analytics. The latest policy will be posted on this page with a new effective date.</p>
+      <p>We may update this policy if SingSpark's features or data practices change. The latest policy will be posted on this page with a new effective date.</p>
 
       <h2>Contact</h2>
       <p>Questions or privacy requests can be sent to <a href="mailto:support@eric-lam.com">support@eric-lam.com</a>.</p>
 
       <hr class="divider">
 
+      <section lang="zh-Hant">
       <h1>SingSpark 隱私政策</h1>
-      <p class="meta">生效日期：2026 年 11 月 28 日</p>
+      <p class="meta">生效日期：2026 年 12 月 1 日</p>
 
-      <p>SingSpark 是一款 iPhone 與 iPad 上的私人練唱 App。設計上不需要帳號、沒有廣告、沒有社交排行，也不會把錄音上傳到雲端。本政策說明 SingSpark 會使用哪些資訊、哪些資料只保存在你的裝置上，以及你可以如何管理它們。</p>
+      <p>SingSpark 是一款 iPhone 與 iPad 練唱 App。你可以免帳號在裝置上練唱。一般練習錄音保存在裝置上。你可以自行匯出錄音，也可以選擇在旋律接龍公開四個音符。本政策說明 SingSpark 會使用哪些資訊、哪些資料只保存在你的裝置上，以及你可以如何管理它們。</p>
 
       <h2>重點摘要</h2>
       <ul>
         <li>SingSpark 不建立使用者帳號。</li>
-        <li>SingSpark 不包含廣告、第三方分析 SDK 或追蹤 SDK。</li>
+        <li>你可以自行選擇分享 App 使用統計、參加「今日同唱」或邀朋友唱歌。這些功能不傳送歌聲、音高樣本、相機畫面、歌詞、歌名、分數或筆記。</li>
         <li>SingSpark 不會為廣告或追蹤目的販售或分享個人資料。</li>
         <li>錄音、匯入音訊、音高資料、歌唱分析、自動調音處理與延遲校準資料都在你的裝置上處理。</li>
-        <li>你的錄音不會上傳到我們的伺服器。</li>
+        <li>只有在你選擇公開四個音後，其他人才能在自己的裝置上播放這段旋律。</li>
       </ul>
 
-      <h2>我們不收集的資料</h2>
-      <p>在目前版本中，SingSpark 不會為追蹤、廣告、分析、建立使用者輪廓或社交功能而收集、傳送、販售或分享個人資料。我們不提供使用者帳號系統，也沒有接收你的歌唱錄音或練習紀錄的後端服務。</p>
+      <h2>自選的 App 使用統計</h2>
+      <p>使用統計預設關閉。服務可用時，你可以在「說明與隱私」開啟。即使曾同意分享學院統計，更新後仍須重新選擇。關閉使用統計時，你仍可練唱、參加「今日同唱」或邀朋友唱歌。</p>
+      <p>開啟後，SingSpark 會記錄你用了哪些功能，及部分操作的進度或結果。例如開啟唱歌頁或作品頁、使用練唱工具、回報唱歌邀請完成、選課、重練、查看方案，以及嘗試購買或恢復購買。購買事件可能包含商品代號。統計不包含付款資料、交易編號、邀請碼或你創作的內容。</p>
+      <p>每筆事件包含隨機產生的安裝識別碼、事件與工作階段識別碼，以及時間。事件也可能包含兩次操作間 App 在前景啟用的時長。我們透過安裝識別碼了解同一次安裝會再次使用哪些功能。服務會將事件存入 Cloudflare D1。若已設定 Google Analytics 4（GA4），伺服器也會透過 Measurement Protocol 將安裝識別碼與部分事件資料送到 Google。我們使用報表改善 SingSpark，不使用廣告識別碼或建立廣告受眾。</p>
+      <p>裝置最多暫存 120 筆待傳事件，最長 48 小時。關閉統計會停止後續傳送，並清除待傳事件與本機識別碼。再次開啟時，App 會產生新的識別碼。D1 先前收到的事件會在滿 90 天後排程刪除。Google 依 GA4 資源的保存設定處理使用者與事件明細。彙總報表可能保存更久。</p>
+
+      <h2>今日同唱</h2>
+      <p>服務可用時，你可以自己練唱，並看到今天同場的完成回報與鼓勵總數。開啟「今日同唱」會取得這兩項合計與 UTC 日期。儲存一段本機錄音後，你可以選擇回報完成。若已有另一份不同憑證回報完成，你還能送出一次固定鼓勵給全場。今日同唱不傳送即時歌聲，也不公開名單、個人檔案或私人訊息。</p>
+      <p>每次回報只傳送 UTC 日期與當日專用憑證。Cloudflare 保存日期、憑證的雜湊值、該憑證是否送過鼓勵，以及全場合計。紀錄沒有錄音、歌名、歌詞、分數、曲譜、自由文字或精確時間。同一個人若使用多台裝置，可能產生多份憑證。畫面上的數字在 UTC 午夜歸零。排程會清除過期日期與憑證。供應商的備份可能保存較久。</p>
+
+      <h2>自選的唱歌邀請</h2>
+      <p>你可以分享連結，讓朋友開啟指定的唱歌模式。線上邀請服務可用時，你也可以建立七天有效的邀請。Cloudflare 會保存唱歌模式、隨機邀請碼、到期時間與完成回報次數。取得連結的人都能查看模式與回報次數，也可以轉傳。每個人可以選自己的歌。邀請不傳送錄音、歌名、分數或聯絡人清單。</p>
+      <p>在裝置上錄好並儲存一段演唱後，你可以決定是否回報完成。只有選擇回報時，App 才會送出該邀請專用的憑證。服務保存憑證的雜湊值，以免同一憑證重複計數。一個人使用多台裝置可能產生多次完成回報。如果你另外開啟使用統計，App 也可能記錄你用了邀請功能，統計不含邀請碼或憑證。</p>
+      <p>從裝置移除邀請時，線上的回報次數會保留。邀請連結七天後失效。服務會定期清除過期邀請與憑證的雜湊值。供應商的備份可能保存較久。Cloudflare 為了傳遞請求與限制濫用，會處理 IP 位址等網路資料。邀請資料庫不保存這些位址。單純分享唱歌入口時，不會統計完成回報次數。</p>
+
+      <h2>自選公開的旋律接龍</h2>
+      <p>你可以從五個音高中選四個音，在裝置上試聽並跟唱。選擇「公開這四個音」後，其他人就能在自己的裝置用內建音色播放這個排列，再接一段旋律。接龍只分享音符。你的錄音、歌聲、歌詞及自由輸入的文字都不會傳到接龍服務。</p>
+      <p>Cloudflare D1 保存四個音的排列、固定題目、作品識別碼、回應的上一棒識別碼、建立時間、公開狀態及作者代碼。服務從投稿裝置專用憑證產生作者代碼。公開清單顯示音符、題目、作品識別碼、上一棒識別碼及作者代碼。你可在自己的裝置隱藏作者。使用統計需另行同意，GA4 不會收到音符、作品識別碼或接龍憑證。</p>
+      <p>作品最多公開七天。你可以從投稿裝置撤回作品。檢舉時會傳送作品識別碼與接龍專用憑證，D1 保存從該憑證產生的檢舉者代碼。三份不同憑證檢舉同一作品後，服務會自動隱藏作品。撤回或隱藏後，服務立即停止新的公開讀取。每小時的清理作業會分批刪除到期作品及相關檢舉。先前已下載的音符與供應商備份可能保留更久。</p>
+      <p>如有下架請求、權利爭議，或遺失投稿裝置而需要協助，請聯絡 <a href="mailto:support@eric-lam.com">support@eric-lam.com</a>。若能提供唱題、大約日期或作品識別碼，有助於找到作品。</p>
 
       <h2>麥克風</h2>
       <p>SingSpark 只會在練唱功能需要時請求麥克風權限，例如即時聽見自己、音高偵測、錄音、延遲校準與歌唱分析。麥克風輸入會在你的裝置上進行本地處理。當你停止練唱或停止錄音時，SingSpark 會依照 App 控制與 iOS 生命週期結束收音工作階段。</p>
 
       <h2>錄音與練習資料</h2>
-      <p>你的錄音會儲存在 SingSpark 的本地 App 儲存空間。SingSpark 也可能在本地保存錄音名稱、日期、時長、選取的人聲效果、波形資料、音高樣本、頻譜資料、教練分析結果、自動調音設定、音量設定與藍牙延遲校準值。這些資料用於顯示錄音庫、回放錄音、提供歌唱建議，以及記住你偏好的練唱設定。</p>
+      <p>一般練習錄音會儲存在 SingSpark 的本地 App 儲存空間。SingSpark 也可能在本地保存錄音名稱、日期、時長、選取的人聲效果、波形資料、音高樣本、頻譜資料、教練分析結果、自動調音設定、音量設定與藍牙延遲校準值。這些資料用於顯示錄音庫、回放錄音、提供歌唱建議，以及記住你偏好的練唱設定。</p>
       <p>在 SingSpark 內刪除錄音後，該錄音會從 App 的本地資料庫移除。你也可以透過刪除 SingSpark 來移除本地 App 資料。如果你主動使用 iOS 分享功能匯出或分享錄音，分享出去的副本會由你選擇的目的地處理。</p>
 
       <h2>匯入音訊與其他音樂 App</h2>
@@ -151,7 +189,7 @@
       <p>在聲樂學院的課程裡，你可以選擇把 iPhone 輕貼在肋骨上，讓 App 感測呼吸的起伏；App 也可以用震動帶出呼吸的節奏。動作感測資料只在課程進行時於你的裝置上使用，不會儲存或上傳。</p>
 
       <h2>歌詞、同播共享與歌曲推薦</h2>
-      <p>在 iOS 26 或更新版本上，SingSpark 可以用 Apple 的語音辨識在你的裝置上辨識歌詞；Apple 可能會下載一次語音模型，你的音訊不會傳給我們。在 FaceTime 通話中使用同播共享時，你選擇分享的歌曲（伴奏、音高線與歌詞）會透過 Apple 的同播共享傳給通話中的人，並在共享結束時移除。為了推薦適合你的流行歌，SingSpark 會從 Apple 下載公開的排行榜與試聽片段，並在你的裝置上分析；你的音域資料不會離開你的裝置。</p>
+      <p>在 iOS 26 或更新版本上，SingSpark 可以用 Apple 的語音辨識在你的裝置上辨識歌詞；Apple 可能會下載一次語音模型，你的音訊不會傳給我們。在 FaceTime 通話中使用同播共享時，每位參與者都在自己的裝置選擇並確認有權使用的同一版本伴奏。SingSpark 透過 Apple 的同播共享傳送就緒狀態與播放控制。音檔、歌名、音高導引與歌詞都保留在各自的裝置上。為了推薦適合你的流行歌，SingSpark 會從 Apple 下載公開的排行榜與試聽片段，並在你的裝置上分析；你的音域資料不會離開你的裝置。</p>
 
       <h2>App 內購買</h2>
       <p>SingSpark Pro 與 Pro 學院（包含學院加購）透過 Apple 的 App 內購買系統提供。Apple 負責處理付款，並透過 StoreKit 提供交易與權益資訊，讓 SingSpark 解鎖 Pro 與學院功能。我們不會取得你的完整付款卡號或銀行資料。</p>
@@ -163,22 +201,24 @@
       <p>如果你透過電子郵件聯絡我們，我們會收到你的電子郵件地址，以及你選擇在訊息中提供的資訊，例如裝置型號、iOS 版本、截圖或問題描述。我們只會使用客服訊息來回覆你的請求並改善 SingSpark 支援。除非我們明確請你提供，且你願意分享，否則請不要寄送私人錄音。</p>
 
       <h2>兒童隱私</h2>
-      <p>SingSpark 並非設計用來刻意收集兒童的個人資料。由於錄音與練習資料預設保存在本地端，家長或監護人可以在 App 內刪除錄音，或直接刪除 App 以移除資料。</p>
+      <p>SingSpark 並非設計用來刻意收集兒童的個人資料。一般練習錄音預設保存在裝置上。家長或監護人如需協助移除已分享的旋律，可聯絡客服。</p>
 
       <h2>你的選擇</h2>
       <ul>
         <li>你可以在 iOS 設定中允許或撤回麥克風、相機與照片圖庫權限。</li>
-        <li>你可以在 SingSpark 內刪除錄音。</li>
+        <li>你可以在「說明與隱私」開關 App 使用統計，也可以自行決定是否回報今日同唱、送鼓勵或分享好友邀請。</li>
+        <li>你可以在 SingSpark 內刪除一般練習錄音，並從投稿裝置撤回已公開的旋律。</li>
         <li>你可以自行決定是否匯出或分享錄音。</li>
         <li>你可以透過 Apple 的購買恢復流程恢復購買項目。</li>
         <li>你可以聯絡我們詢問本政策，或詢問你曾寄給我們的客服訊息。</li>
       </ul>
 
       <h2>政策更新</h2>
-      <p>如果 SingSpark 的功能或資料處理方式改變，例如未來加入雲端同步、伺服器端分析、當機回報或分析工具，我們可能會更新本政策。最新版會發布在本頁，並標示新的生效日期。</p>
+      <p>如果 SingSpark 的功能或資料處理方式改變，我們可能會更新本政策。最新版會發布在本頁，並標示新的生效日期。</p>
 
       <h2>聯絡我們</h2>
       <p>如有問題或隱私相關請求，請寄信至 <a href="mailto:support@eric-lam.com">support@eric-lam.com</a>。</p>
+      </section>
     </section>
   </main>
 </body>

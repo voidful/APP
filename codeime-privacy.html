@@ -163,7 +163,7 @@
     <section>
       <h2>Connections to Your Servers</h2>
       <p>SSH Dev connects directly from your device to the servers in your configuration, through the jump hosts you configure, or through Cloudflare Access when a server uses it. Terminal sessions, port forwarding, and agent tasks travel only between your device and your servers. They do not pass through servers run by the developer of CodeIME.</p>
-      <p>When you set up Agent Tasks on a host, CodeIME installs a small helper in <code>~/.codeime</code> on that server. It reads the Claude Code and Codex sessions there and sends them to the app over your SSH connection.</p>
+      <p>When you set up Agent Tasks on a host, CodeIME installs a small helper in <code>~/.codeime</code> on that server. It reads the Claude Code, Codex, and Antigravity sessions there and sends them to the app over your SSH connection.</p>
       <p>Cloudflare Access sign-in happens in a web view with your organization's Cloudflare Access, under Cloudflare's privacy policy. The resulting sign-in token is kept in the Keychain on your device.</p>
     </section>
 
